@@ -1,0 +1,6 @@
+sleutel/
+local.properties
+.gradle/
+build/
+app/build/
+*.jks

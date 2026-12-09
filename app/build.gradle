@@ -1,0 +1,28 @@
+plugins { id 'com.android.application' }
+def props = new Properties()
+def pf = rootProject.file('sleutel/sleutel.properties')
+if (pf.exists()) pf.withInputStream { props.load(it) }
+android {
+    namespace 'nl.dravenlock.opruimer'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'nl.dravenlock.opruimer'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName '0.1.0'
+    }
+    signingConfigs {
+        release {
+            if (pf.exists()) {
+                storeFile rootProject.file(props['storeFile'])
+                storePassword props['storePassword']
+                keyAlias props['keyAlias']
+                keyPassword props['keyPassword']
+            }
+        }
+    }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.release } }
+    lint { checkReleaseBuilds false; abortOnError false }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
