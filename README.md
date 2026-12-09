@@ -4,6 +4,10 @@
 
 **EN** — A small, free Android app for (older) phones. It shows which regular apps may be running in the background and cleans them up with one tap, so your phone gets faster and the battery lasts longer.
 
+[![Uitlegvideo / explainer video](https://dravenlock.nl/video/DraveOpruimer.jpg)](https://dravenlock.nl/video/DraveOpruimer.mp4)
+
+▶ **[Bekijk de uitlegvideo / watch the explainer video (Dutch)](https://dravenlock.nl/video/DraveOpruimer.mp4)**
+
 ## Wat doet hij? / What does it do?
 - Lijst van alle niet-systeem-apps die niet gestopt zijn / list of all non-system apps that are not stopped
 - **Rode rand** = die app draait nu een dienst / **red border** = that app is running a service right now
